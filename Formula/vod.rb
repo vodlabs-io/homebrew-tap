@@ -1,7 +1,7 @@
 class Vod < Formula
   desc "Command-line live stream recorder for 50+ platforms (VodLabs Recorder)"
   homepage "https://vodlabs.io/features/command-line/"
-  version "0.0.41"
+  version "0.0.42"
   license "PolyForm-Noncommercial-1.0.0"
 
   livecheck do
@@ -12,21 +12,21 @@ class Vod < Formula
   on_macos do
     on_arm do
       url "https://github.com/vodlabs-io/recorder/releases/download/v#{version}/cli_darwin_arm64.tar.gz"
-      sha256 "7c999151a7b9cbdc220b4cba344b79b1a68b7e089bf1fe08c70570b3bdef917d"
+      sha256 "996ef742a97026d5b2997da6446016b6f436af75c60a422adb7796b1f93f01ac"
     end
     on_intel do
       url "https://github.com/vodlabs-io/recorder/releases/download/v#{version}/cli_darwin_amd64.tar.gz"
-      sha256 "e1ce8470585b0ee02b4019680f8f2ff75265a2f07323d1a0e930182fd1e95807"
+      sha256 "791c37211990f88a89178ca0a26974abc7ec1ad107ce0a491395f0df0e2d010a"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/vodlabs-io/recorder/releases/download/v#{version}/cli_linux_arm64.tar.gz"
-      sha256 "59a549d484423e7e393be428ee66c1d255187cee274a0a76481afb16e29ad436"
+      sha256 "3cf1692fef1bdac4600f601b52543255eb88a5d8461abe1ff45f09eaf7111551"
     end
     on_intel do
       url "https://github.com/vodlabs-io/recorder/releases/download/v#{version}/cli_linux_amd64.tar.gz"
-      sha256 "baf13919500fab7d9526450065b1291289ce831a9023fb70ed105e78bb756974"
+      sha256 "e849e34576953381471b4f75dce22613512d498197a3531b46dcedd84e51f468"
     end
   end
 
