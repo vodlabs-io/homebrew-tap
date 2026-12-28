@@ -1,9 +1,9 @@
 cask "vodlabs-recorder" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.43"
-  sha256 arm:   "efc0b1915ff53d3b97b3ba6b44e79594b667fd1c98091f571bf6d65821326f97",
-         intel: "a9d8fec706df1614c6e0b451bc47441e60dea8d97e6477283cc2d930078c1e4d"
+  version "0.0.44"
+  sha256 arm:   "761e6741bcf7025bbe637a4a49acc026419b6f0206c6d4865cc64310aaf147aa",
+         intel: "7bfd4975cb449f2567897cdfd4082cf8f31c64511a655bf49349840e37d334bf"
 
   url "https://github.com/vodlabs-io/recorder/releases/download/v#{version}/VodLabs-Recorder-macOS-#{arch}.dmg"
   name "VodLabs Recorder"
